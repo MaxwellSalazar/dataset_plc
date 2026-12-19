@@ -1,0 +1,22 @@
+# Documentos de trabajo y correspondencia local
+/MDPI_*/
+/*.zip
+/historial_envio/
+/*_REVISORES_*.md
+/plc_dataset.md
+/corregir_*.py
+/Cuestionario*.docx
+~$*
+
+# Capturas de pantalla y sesiones con identificadores de red
+/Evidencia_PLC/4_capturas_pantalla/
+/Evidencia_PLC/2_codigo/plcbench/datos/
+
+# Entorno local
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+*.aux
+*.log
+*.synctex.gz
